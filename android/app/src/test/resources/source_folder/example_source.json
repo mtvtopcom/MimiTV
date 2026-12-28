@@ -1,0 +1,41 @@
+{
+  "id": "example",
+  "displayName": "示例源",
+  "baseUrl": "https://example.com",
+  "hasCategoryPages": false,
+
+  "paths": {
+    "relativePathTemplate": "/demo/{id}",
+    "detailPathTemplate": "/demo/{id}",
+    "listPathPattern": "/list?page={page}",
+    "detailPathPattern": "/demo/{id}",
+    "archiveIdRegex": "^/demo/([A-Za-z0-9_-]+)$",
+    "categoryPathRegex": ""
+  },
+
+  "selectors": {
+    "listCardSelector": ".video-list .video-card",
+    "listCardLinkSelector": "a[href]",
+    "listCardTitleSelector": ".video-title",
+    "listCardCoverSelector": "img",
+    "listCardCoverAttr": "src",
+    "listCardCategorySelector": "",
+    "navigationLinkSelector": "",
+    "paginationLinkSelector": "a[href]",
+    "detailImageSelector": ".detail-body img[src]",
+    "detailImageAttr": "src",
+    "detailVideoSelector": "video[src], video source[src]",
+    "detailVideoAttr": "src",
+    "detailVideoTypeAttr": "type",
+    "detailDescriptionSelector": ".detail-description",
+    "detailCategorySelector": ".breadcrumbs .category"
+  },
+
+  "options": {
+    "defaultVideoType": "hls",
+    "connectTimeoutMs": 10000,
+    "userAgent": "Mozilla/5.0 (Linux; Android 11; MiTV-MFTR0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+  },
+
+  "customScraper": ""
+}

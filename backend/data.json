@@ -1,0 +1,33 @@
+[
+  {
+    "id": "demo001",
+    "title": "示例条目 01 - HLS",
+    "url": "https://example.com/demo/demo001",
+    "cover_image": "https://picsum.photos/id/1011/1280/720",
+    "author": "MimiTV",
+    "publish_date": "2026-12-28",
+    "categories": "示例,风景",
+    "description": "公开仓库示例数据：HLS 播放样例。",
+    "images": [
+      "https://picsum.photos/id/1011/1600/900",
+      "https://picsum.photos/id/1012/1600/900"
+    ],
+    "video_url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+    "video_type": "hls"
+  },
+  {
+    "id": "demo002",
+    "title": "示例条目 02 - MP4",
+    "url": "https://example.com/demo/demo002",
+    "cover_image": "https://picsum.photos/id/1025/1280/720",
+    "author": "MimiTV",
+    "publish_date": "2026-12-28",
+    "categories": "示例,动物",
+    "description": "公开仓库示例数据：MP4 播放样例。",
+    "images": [
+      "https://picsum.photos/id/1025/1600/900"
+    ],
+    "video_url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "video_type": "mp4"
+  }
+]

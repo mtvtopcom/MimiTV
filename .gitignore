@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+
+# SQLite / local data
+*.db
+*.db-shm
+*.db-wal
+
+# Android / Gradle
+.gradle/
+local.properties
+**/build/
+**/captures/
+**/.cxx/
+
+# IDE
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Private source extension (local only)
+android-private-sources/src/main/java/**
+!android-private-sources/src/main/java/.gitkeep
+
+# Sources plugin: 只提交示例源（_example），忽略全部私有源文件夹
+sources/*
+!sources/_example/
+!sources/README.md
+!sources/AGENT_PROMPT.md
